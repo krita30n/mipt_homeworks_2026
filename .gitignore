@@ -38,6 +38,8 @@ pip-delete-this-directory.txt
 
 # Unit test / coverage reports
 htmlcov/
+!final_project/htmlcov/
+!final_project/htmlcov/**
 .tox/
 .nox/
 .coverage
@@ -137,6 +139,7 @@ celerybeat.pid
 # Environments
 .env
 .envrc
+final_project/config.yaml
 .venv
 env/
 venv/
